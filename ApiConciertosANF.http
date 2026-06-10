@@ -1,0 +1,6 @@
+@ApiConciertosANF_HostAddress = http://localhost:5290
+
+GET {{ApiConciertosANF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
